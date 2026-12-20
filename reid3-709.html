@@ -67,6 +67,9 @@
   .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; max-width: 680px; margin: 0 auto; background: var(--navy); display: grid; grid-template-columns: repeat(4, 1fr); border-top: 3px solid var(--gold); z-index: 100; }
   .sticky-btn { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 11px 4px; text-decoration: none; color: rgba(255,255,255,0.75); font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
   .sticky-btn span:first-child { font-size: 19px; }
+  .video-wrap { margin: 0 0 20px; border-radius: 12px; overflow: hidden; background: #000; position: relative; padding-top: 56.25%; }
+  .video-wrap iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+  .video-label { font-size: 12px; font-weight: 700; color: var(--navy); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
 </style>
 </head>
 <body>
@@ -189,7 +192,14 @@
 
 <!-- WITH PARKING ROUTE -->
 <div id="with-park" class="route-section steps-wrap">
-<div style="background:#130e3d;border-radius:12px;padding:14px 16px;margin:0 0 16px;font-size:14px;color:rgba(255,255,255,0.92);line-height:1.6;display:flex;gap:12px;align-items:flex-start;"><span style="font-size:20px;flex-shrink:0;">&#128245;</span><div><strong style="display:block;margin-bottom:4px;color:#f8ad0e;">NO PHONE SIGNAL IN THE CAR PARK</strong>Read these steps <strong>before</strong> you drive in. Once you are underground you will have no reception, so this page will not load.</div></div>
+<div style="background:#130e3d;border-radius:12px;padding:14px 16px;margin:0 0 16px;font-size:14px;color:rgba(255,255,255,0.92);line-height:1.6;display:flex;gap:12px;align-items:flex-start;"><span style="font-size:20px;flex-shrink:0;">&#128245;</span><div><strong style="display:block;margin-bottom:4px;color:#f8ad0e;">NO PHONE SIGNAL IN THE CAR PARK</strong>Watch the video and read these steps <strong>before</strong> you drive in. Once you are underground you will have no reception, so this page will not load.</div></div>
+    <div style="margin-bottom:20px;">
+      <div class="video-label">&#127916; &nbsp;Parking Walkthrough Video</div>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/6edKYPvCHh0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="step-text" style="margin-top:-10px;">This video takes you to the black garage door. When you get there, <strong>take a left</strong> and use the <strong>buttons on your remote</strong> to open the garage door. Then follow the photos from <strong>Step 8</strong> to your car space <strong>709/1</strong>.</div>
+    </div>
 
 
   <div class="step-card parking">
